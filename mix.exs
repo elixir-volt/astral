@@ -42,7 +42,7 @@ defmodule Astral.MixProject do
     [
       {:volt, "~> 0.22.0"},
       {:file_system, "~> 1.0"},
-      {:mdex, "~> 0.14.1"},
+      {:mdex, "~> 0.15.0"},
       {:lumis, "~> 0.10", optional: true},
       {:yaml_elixir, "~> 2.12"},
       {:json_spec, "~> 1.1"},
