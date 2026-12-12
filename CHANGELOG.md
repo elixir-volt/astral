@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Require MDEx 0.15.0 so sites can use its Markdown security fixes.
+
 ## 0.8.0 - 2026-10-25
 
 ### Breaking changes
