@@ -1,10 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.8.1 - 2026-12-12
 
 ### Changed
 
-- Require MDEx 0.15.0 so sites can use its Markdown security fixes.
+- Require MDEx 0.15, which fixes ten advisories in MDEx 0.14 (CVE-2026-129522, CVE-2026-131906, CVE-2026-134915, CVE-2026-134916, CVE-2026-135699, CVE-2026-135775, CVE-2026-136129, CVE-2026-136130, CVE-2026-136268, CVE-2026-137162). They affect `MDEx.stream/2`, `MDEx.to_slack/2` and Quill Delta output, which Astral does not use, so a site is affected only if its own code calls them. MDEx 0.15 removes the deprecated `~m` sigil; use `~MD` instead.
 
 ## 0.8.0 - 2026-10-25
 
